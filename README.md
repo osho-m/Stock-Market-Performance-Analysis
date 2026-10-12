@@ -1,10 +1,10 @@
 # Stock Market Performance Analysis
 
-A data analysis project that pulls **real-time historical stock data** using the `yfinance` API and visualises the performance of major tech companies over the last 3 months using interactive Plotly charts.
+Compare Apple, Microsoft, Netflix and Google share prices over a three-month window. The notebook downloads historical prices with `yfinance` and plots them with Plotly.
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 This project analyses and compares the stock market performance of 4 major tech companies — **Apple, Microsoft, Netflix, and Google** — using live financial data fetched directly from Yahoo Finance.
 
@@ -15,7 +15,7 @@ This project analyses and compares the stock market performance of 4 major tech 
 
 ---
 
-## 📊 Companies Analysed
+## Companies Analysed
 
 | Ticker | Company |
 |---|---|
@@ -28,7 +28,7 @@ This project analyses and compares the stock market performance of 4 major tech 
 
 ---
 
-## 📈 Data Features
+## Data Features
 
 | Column | Description |
 |---|---|
@@ -43,7 +43,7 @@ This project analyses and compares the stock market performance of 4 major tech 
 
 ---
 
-## 🔧 Analysis Workflow
+## Analysis Workflow
 
 1. **Install & Import Libraries** — `yfinance`, `pandas`, `plotly`
 2. **Fetch Live Data** — Download last 3 months of OHLCV data for all 4 tickers using `yfinance`
@@ -53,20 +53,20 @@ This project analyses and compares the stock market performance of 4 major tech 
 
 ---
 
-## 📉 Sample Price Snapshot (March–June 2023)
+## Sample Price Snapshot (March–June 2023)
 
 | Ticker | Start Price (~) | End Price (~) | Trend |
 |---|---|---|---|
-| AAPL | $151 | $181 | 📈 +20% |
-| MSFT | $255 | $335 | 📈 +31% |
-| NFLX | $315 | $400 | 📈 +27% |
-| GOOG | — | — | 📈 Upward |
+| AAPL | $151 | $181 | +20% |
+| MSFT | $255 | $335 | +31% |
+| NFLX | $315 | $400 | +27% |
+| GOOG | — | — | Upward |
 
 > Prices fetched dynamically — run the notebook to get the latest 3-month window.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - Python 3.x
 - Pandas
@@ -76,7 +76,7 @@ This project analyses and compares the stock market performance of 4 major tech 
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Stock-Market-Performance-Analysis/
@@ -87,7 +87,7 @@ Stock-Market-Performance-Analysis/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -105,7 +105,7 @@ jupyter notebook Code/Stock_Market_Performance_Analysis.ipynb
 
 ---
 
-## 🔍 Key Concepts Demonstrated
+## Key Concepts Demonstrated
 
 - **Live Data Fetching** — Using `yfinance` to pull real financial data via API
 - **Multi-ticker Analysis** — Combining data from multiple stocks into a single DataFrame
@@ -115,7 +115,7 @@ jupyter notebook Code/Stock_Market_Performance_Analysis.ipynb
 
 ---
 
-## 👤 Author
+## Author
 
 **Osho Muralidaran**  
 [LinkedIn](https://www.linkedin.com/in/osho-m) · [GitHub](https://github.com/osho-m)
