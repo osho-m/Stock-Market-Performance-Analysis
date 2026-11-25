@@ -62,7 +62,7 @@ This project analyses and compares the stock market performance of 4 major tech 
 | NFLX | $315 | $400 | +27% |
 | GOOG | — | — | Upward |
 
-> Prices fetched dynamically — run the notebook to get the latest 3-month window.
+The saved [price chart](Images/Performance.png) and [faceted view](Images/Faceted%20Chart.png) show the earlier run. Each fresh download uses the current date and the preceding three calendar months.
 
 ---
 
@@ -92,7 +92,7 @@ Stock-Market-Performance-Analysis/
 ### Prerequisites
 
 ```bash
-pip install yfinance pandas plotly
+python -m pip install notebook yfinance pandas plotly statsmodels
 ```
 
 ### Run the Notebook
@@ -101,7 +101,9 @@ pip install yfinance pandas plotly
 jupyter notebook Code/Stock_Market_Performance_Analysis.ipynb
 ```
 
-> **Note:** An active internet connection is required — the notebook fetches live data from Yahoo Finance at runtime.
+The download cell needs internet access. The final Apple–Microsoft scatter plot requests an OLS trendline, which uses `statsmodels`. If the packages are already installed in your kernel, skip the notebook's opening `!pip install` cell.
+
+See [how to check the downloaded columns and save a fixed snapshot](docs/price-inputs.md) or [why the rolling charts start with gaps](docs/rolling-windows.md).
 
 ---
 
