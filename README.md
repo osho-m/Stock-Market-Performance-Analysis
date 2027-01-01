@@ -4,6 +4,8 @@ Compare Apple, Microsoft, Netflix and Google share prices over a three-month win
 
 ---
 
+![Workflow: Load daily market prices. Calculate trends and moving averages. Compare performance across companies](demo-workflow.gif)
+
 ## Project Overview
 
 This project analyses and compares the stock market performance of 4 major tech companies — **Apple, Microsoft, Netflix, and Google** — using live financial data fetched directly from Yahoo Finance.
